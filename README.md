@@ -1,3 +1,5 @@
+This project fully breaks down the data analytics framework with an example dataset.
+
 I got the data analysis project from a course in Udemy. His name is Baraa. So here's the link in Udemy:
 
 The Complete SQL Bootcamp (30 Hours): Go from Zero to Hero
