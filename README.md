@@ -7,3 +7,5 @@ He has a YouTube channel (Data With Baraa) and has posted the SQL bootcamp on Yo
 
 SQL Full Course For Beginners (30 Hours) - From Zero To Hero
 https://youtu.be/SSKVgrwhzus?si=H3kci5ju9mVBlZ1s
+
+Finished in November 28, 2026.
